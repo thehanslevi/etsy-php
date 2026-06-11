@@ -25,7 +25,7 @@ composer require breakpoint/etsy-php
 Usage to access all featured listings:
 
 ```php
-$esty = new \breakpoint\etsy\EtsyClient('your-keystring', 'your-secret');
+$etsy = new \breakpoint\etsy\EtsyClient('your-keystring', 'your-secret');
 $results = $etsy->listing->findAllFeaturedListings();
 
 foreach ($results as $item) {
@@ -124,7 +124,7 @@ echo $listing->getType(); // 'Listing'
 All methods which require a [permission scope](https://www.etsy.com/developers/documentation/getting_started/oauth#section_permission_scopes) will need oauth access via an access and secret token.  An easy way to generate these is by using `y0lk/oauth1-etsy`.  You'll specify these values when creating the `EtsyClient` object.
 
 ```php
-$esty = new \breakpoint\etsy\EtsyClient('your-keystring', 'your-secret', 'access_token', 'token_secret');
+$etsy = new \breakpoint\etsy\EtsyClient('your-keystring', 'your-secret', 'access_token', 'token_secret');
 ```
 
 ## Provisional Users
